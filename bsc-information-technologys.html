@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Information Technology - College Name</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+         }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .navbar {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar li {
+            margin: 0 1rem;
+            position: relative;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            display: block;
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #34495e;
+            border-radius: 4px;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: #34495e;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        .dropdown-menu li {
+            margin: 0;
+        }
+
+        .dropdown-menu a {
+            padding: 12px 16px;
+            display: block;
+            color: white;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #2c3e50;
+        }
+
+        .department-section {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .department-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+
+        .department-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .department-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .content-section {
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            border-left: 4px solid #3498db;
+        }
+
+        .content-section p {
+            margin-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .faculty-card {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-radius: 4px;
+            border-left: 4px solid #28a745;
+        }
+
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+      <header>
+    <div class="nav-container">
+      <div class="logo-title">SPK College</div>
+
+      <!-- Hamburger Icon -->
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="about-us.html">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a href="about-us.html">About SPK</a></li>
+            <li><a href="about-us.html#vision">Vision and Mission</a></li>
+            <li><a href="president.html">President Message</a></li>
+            <li><a href="principal.html">Principal Message</a></li>
+            <li><a href="administrative-staff.html">Administrative Staff</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="admission.html">Admission</a>
+          <ul class="dropdown-menu">
+            <li><a href="certificate-courses.html">Certificate Course</a></li>
+            <li><a href="admission-contact.html">Admission Contact</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Departments</a>
+          <ul class="dropdown-menu">
+            <li class="dropdown">
+              <a href="#">Science</a>
+              <ul class="dropdown-menu">
+                <li><a href="computer-science.html">B.Sc. Computer Science</a></li>
+                <li><a href="bsc-physics.html">B.Sc. Physics</a></li>
+                <li><a href="bsc-chemistry.html">B.Sc. Chemistry</a></li>
+                <li><a href="bsc-information-technology.html">B.Sc. Information Technology</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#">Arts</a>
+              <ul class="dropdown-menu">
+                <li><a href="ba-english.html">B.A. English</a></li>
+                <li><a href="ba-hindi.html">B.A. Hindi</a></li>
+                <li><a href="ba-marathi.html">B.A. Marathi</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#">Commerce</a>
+              <ul class="dropdown-menu">
+                <li><a href="bcom-bank-insu.html">B.Com Banking & Insurance</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      
+
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li class="dropdown login">
+          <a href="#">Login</a>
+          <ul class="dropdown-menu">
+            <li><a href="student-login.php">Student Login</a></li>
+            <li><a href="faculty-login.php">Faculty Login</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+    <main class="department-section">
+        <div class="department-header">
+            <h1>Department of Information Technology</h1>
+            <p>Empowering Future Technology Leaders</p>
+        </div>
+
+        <h2 class="section-title">1. Name of the Department</h2>
+        <div class="content-section">
+            <p>Information Technology</p>
+        </div>
+
+        <h2 class="section-title">2. Year of Establishment</h2>
+        <div class="content-section">
+            <p>2005</p>
+        </div>
+
+        <h2 class="section-title">3. Name of Program/Courses Offered</h2>
+        <div class="content-section">
+            <p>B.Sc. in Information Technology</p>
+        </div>
+
+        <h2 class="section-title">4. Names of Interdisciplinary Courses and the Departments/Units Involved</h2>
+        <div class="content-section">
+            <p>• Cybersecurity Fundamentals (with Department of Computer Science)</p>
+            <p>• Business Analytics (with Department of Commerce)</p>
+        </div>
+
+        <h2 class="section-title">5. Annual/Semester/Choice Based</h2>
+        <div class="content-section">
+            <p>Choice Based Credit System (CBCS)</p>
+        </div>
+
+        <h2 class="section-title">6. Participation of the Department in the Courses Offered by Other Departments</h2>
+        <div class="content-section">
+            <p>• Guest lectures for Computer Science and Electronics departments</p>
+            <p>• Technical workshops for Commerce students on data visualization</p>
+        </div>
+
+        <h2 class="section-title">7. Courses in Collaboration with Other Universities, Industries, Foreign Institutions, etc.</h2>
+        <div class="content-section">
+            <p>• Certificate Course in Cloud Computing (in collaboration with AWS Educate)</p>
+            <p>• Industry-led seminar series with Infosys and TCS</p>
+        </div>
+
+        <h2 class="section-title">8. Details of Courses/Program Discontinued (if any) with Reasons</h2>
+        <div class="content-section">
+            <p>• Diploma in Web Technology (Discontinued due to curriculum restructuring in 2018)</p>
+        </div>
+
+        <h2 class="section-title">👨‍🏫 Teaching Posts</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Designation</th>
+                    <th>Sanctioned</th>
+                    <th>Filled</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Professors</td>
+                    <td>01</td>
+                    <td>00</td>
+                </tr>
+                <tr>
+                    <td>Associate Professors</td>
+                    <td>02</td>
+                    <td>02</td>
+                </tr>
+                <tr>
+                    <td>Assistant Professors</td>
+                    <td>04</td>
+                    <td>03</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">11. List of Senior Visiting Faculty</h2>
+        <div class="faculty-grid">
+            <div class="faculty-card">
+                <strong>Mr. Rajeev Kulkarni (Infosys)</strong>
+                <p>Guest Lecture on DevOps</p>
+            </div>
+            <div class="faculty-card">
+                <strong>Dr. Anjali Deshmukh (IIT Bombay)</strong>
+                <p>Seminar on AI Ethics</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">12. Percentage of Lectures Delivered and Practical Classes Handled by Temporary Faculty</h2>
+        <div class="content-section">
+            <p>10%</p>
+        </div>
+
+        <h2 class="section-title">13. Student–Teacher Ratio (Program Wise)</h2>
+        <div class="content-section">
+            <p>• FY B.Sc. IT: 45 — 15:01</p>
+            <p>• SY B.Sc. IT: 42 — 14:01</p>
+            <p>• TY B.Sc. IT: 40 — 13:01</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 College Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

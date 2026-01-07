@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Pancham Khemraj Mahavidyalaya</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
+  <link rel="stylesheet" href="assets/css/navbar-fix.css" />
+</head>
+<body>
+
+  <!-- Header & Navbar -->
+  <!-- For All Pages (index.html, about-us.html, etc.) -->
+  <div class="college-info">
+    <div class="container">
+      <img src="https://www.spkcollege.org/uploads/1640692866.png" alt="College Logo" class="college-logo" />
+      <h2>Sindhudurg Zilla Shikshan Prasarak Mandal's</h2>
+      <h1>Shri Pancham Khemraj Mahavidyalaya, Sawantwadi</h1>
+      <h3>(Autonomous)</h3>
+      <p>
+        Affiliated to University of Mumbai,<br />
+        NAAC Re-Accredited 'A' grade in 3rd Cycle with 3.06 CGPA in May 2019
+      </p>
+    </div>
+  </div>
+  
+  <!-- Responsive Navbar -->
+  <header>
+    <div class="nav-container">
+      <div class="logo-title">SPK College</div>
+  
+      <!-- Hamburger Icon -->
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+  
+        <li class="dropdown">
+          <a href="about-us.html" target="about">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a href="about-us.html" target="about">About SPK</a></li>
+           <li><a href="about-us.html#vision">Vision and Mission</a></li>
+
+            <li><a href="president.html">President Message</a></li>
+            
+            <li><a href="principal.html">Principal Message</a></li>
+            
+            <li><a href="administrative-staff.html">Administrative Staff</a></li>
+            
+          </ul>
+        </li>
+  
+        
+        <li class="dropdown">
+          <a href="#">Admission</a>
+          <ul class="dropdown-menu">
+            <li><a href="certificate-courses.html">Certificate Course</a></li>
+            <li><a href="admission-contact.html">Admission Contact</a></li>
+          </ul>
+        </li>
+       <li class="dropdown">
+  <a href="#">Departments</a>
+  <ul class="dropdown-menu">
+    
+    <li class="dropdown">
+      <a href="#">Science</a>
+      <ul class="dropdown-menu">
+        <li><a href="computer-science.html">B.Sc. Computer Science</a></li>
+        <li><a href="bsc-physics.html">B.Sc. Physics</a></li>
+        <li><a href="bsc-chemistry.html">B.Sc. Chemistry</a></li>
+                    <li><a href="bsc-information-technology.html">B.Sc. Information Technology</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Arts</a>
+      <ul class="dropdown-menu">
+        <li><a href="ba-english.html">B.A. English</a></li>
+        <li><a href="ba-hindi.html">B.A. Hindi</a></li>
+        <li><a href="ba-marathi.html">B.A. Marathi</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Commerce</a>
+      <ul class="dropdown-menu">
+        <li><a href="bcom-bank-insu.html">B.Com Banking & Insurance</a></li>
+        </ul>
+    </li>
+
+  </ul>
+</li>
+
+        
+
+
+       
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li class="dropdown login">
+  <a href="#">Login</a>
+  <ul class="dropdown-menu">
+    <li><a href="student-login.php">Student Login</a></li>
+    <li><a href="faculty-login.php">Faculty Login</a></li>
+  </ul>
+</li>
+
+      </ul>
+    </div>
+  </header>
+  
+  
+  <!-- 1) Hero Banner -->
+ <section class="hero" style="background-image: url('assets/images/collegephoto.webp'); background-size: cover; background-position: center; position: relative; color: white; padding: 100px 20px; text-align: center;">
+  <div class="hero-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); z-index: 1;"></div>
+  
+  <div class="hero-content" style="position: relative; z-index: 2;">
+    <h1>Welcome to SPK Mahavidyalaya</h1>
+    <p>Empowering minds through quality education since 1961</p>
+    <a href="about-us.html" class="btn">Learn More</a>
+  </div>
+</section>
+
+  <!-- 2) Key Stats -->
+  <section class="stats">
+    <div class="stat">
+      <h2>5,000+</h2>
+      <p>Students</p>
+    </div>
+    <div class="stat">
+      <h2>25</h2>
+      <p>Programs</p>
+    </div>
+    <div class="stat">
+      <h2>10,000+</h2>
+      <p>Alumni</p>
+    </div>
+    <div class="stat">
+      <h2>45</h2>
+      <p>Years of Excellence</p>
+    </div>
+  </section>
+ 
+  <div class="home-sections">
+
+    <!-- Notices Section -->
+    <div class="info-box">
+        <h3>📢 Notices</h3>
+
+        <div class="sub-box-container">
+            <button class="sub-box" onclick="showPreviousMonth('notices')">Previous Month</button>
+            <button class="sub-box" onclick="showLastWeek('notices')">Last Week</button>
+        </div>
+
+        <div class="scroll-box" id="scrollContent-notices" onmouseover="stopScroll('notices')" onmouseout="startScroll('notices')">
+            <marquee behavior="scroll" direction="up" scrollamount="3" id="marquee-notices">
+                <div id="notices-content">
+                    <!-- Content will be loaded dynamically -->
+                </div>
+            </marquee>
+        </div>
+
+        <div class="previous-month-content" id="previousMonth-notices" style="display: none;">
+            <p>🗓️ 12th April - College Orientation Program</p>
+            <p>🗓️ 5th April - New Library Resources Added</p>
+        </div>
+    </div>
+
+    <!-- Achievements Section -->
+    <div class="info-box">
+        <h3>🏆 Achievements</h3>
+
+        <div class="sub-box-container">
+            <button class="sub-box" onclick="showPreviousMonth('achievements')">Previous Month</button>
+            <button class="sub-box" onclick="showLastWeek('achievements')">Last Week</button>
+        </div>
+
+        <div class="scroll-box" id="scrollContent-achievements" onmouseover="stopScroll('achievements')" onmouseout="startScroll('achievements')">
+            <marquee behavior="scroll" direction="up" scrollamount="3" id="marquee-achievements">
+                <div id="achievements-content">
+                    <!-- Content will be loaded dynamically -->
+                </div>
+            </marquee>
+        </div>
+
+        <div class="previous-month-content" id="previousMonth-achievements" style="display: none;">
+            <p>🗓️ 7th April - Robotics Club won State Championship</p>
+            <p>🗓️ 22nd April - Students published research in AI Journal</p>
+        </div>
+    </div>
+
+    <!-- Upcoming Events Section -->
+    <div class="info-box">
+        <h3>📅 Upcoming Events</h3>
+
+        <div class="sub-box-container">
+            <button class="sub-box" onclick="showPreviousMonth('events')">Previous Month</button>
+            <button class="sub-box" onclick="showLastWeek('events')">Last Week</button>
+        </div>
+
+        <div class="scroll-box" id="scrollContent-events" onmouseover="stopScroll('events')" onmouseout="startScroll('events')">
+            <marquee behavior="scroll" direction="up" scrollamount="3" id="marquee-events">
+                <div id="events-content">
+                    <!-- Content will be loaded dynamically -->
+                </div>
+            </marquee>
+        </div>
+
+        <div class="previous-month-content" id="previousMonth-events" style="display: none;">
+            <p>🗓️ 9th May - Entrepreneurship Workshop</p>
+            <p>🗓️ 21st May - Inter-College Science Quiz</p>
+        </div>
+    </div>
+
+</div>
+
+  
+
+
+  <!-- 5) Latest News Ticker -->
+  <section class="news-ticker">
+    <h3>Latest News</h3>
+    <marquee behavior="scroll" direction="left">
+      Admissions open for 2025-26 &nbsp;•&nbsp; NAAC Peer Team Visit on 10th Jul &nbsp;•&nbsp; Science Expo on 15th Aug
+    </marquee>
+  </section>
+
+  <!-- 6) College Offerings & Events -->
+<section class="offerings">
+  <h2>College Offerings & Events</h2>
+  <div class="offer-row">
+     <a href="ncc.html" style="text-decoration: none;" target="nccTab">
+    <div class="offer-card" style="background-image: url('assets/images/ncc-icon.jpg');">
+      <div class="text-bar">
+        <h4>National Cadet Corps (NCC)</h4>
+      </div>
+    </div>
+     </a>
+
+     <a href="nss.html" style="text-decoration: none;" target="nssTab">
+    <div class="offer-card" style="background-image: url('assets/images/nss-icon.jpg');background-size: 68%; background-position: center;background-color: #e0e0e0;">
+      <div class="text-bar">
+        <h4>National Service Scheme (NSS)</h4>
+      </div>
+    </div>
+    </a>
+    
+    <a href="sports.html" style="text-decoration: none;" target="sportsTab">
+    <div class="offer-card" style="background-image: url('assets/images/sports-icon.jpg');">
+      <div class="text-bar">
+        <h4>Sports & Athletics</h4>
+      </div>
+    </div>
+    </a>
+
+    <a href="culturalfest.html" style="text-decoration: none;" target="culturalTab">
+    <div class="offer-card" style="background-image: url('assets/images/culture-icon.jpg');">
+      <div class="text-bar">
+        <h4>Cultural Fest</h4>
+      </div>
+    </div>
+  </a>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p><strong>Shri Pancham Khemraj Mahavidyalaya, Sawantwadi</strong><br>
+        Near Moti Talav, Tal - Sawantwadi, Dist - Sindhudurg, 416510</p>
+        <p>Phone: 02363-272017</p>
+        <p>Email: info@spkcollege.org</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Admission Contacts</h4>
+        <p><strong>Science:</strong><br>
+        Dr. G. S. Margaj - 9420209013<br>
+        Dr. D. B. Shinde - 7066175697</p>
+        
+        <p><strong>Arts:</strong><br>
+        Dr. P. G. Naik - 9422374329<br>
+        Dr. S. M. Buva - 9422810226</p>
+        
+        <p><strong>Commerce:</strong><br>
+        Prof. S. A. Deshmukh - 7875582850</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>PG & Professional Courses</h4>
+        <p><strong>MA/M.Sc/M.Com:</strong><br>
+        Mr. Ramchandra Parab - 9423588202</p>
+        
+        <p><strong>BSc IT:</strong><br>
+        Satardekar madam - 7038827443</p>
+        
+        <p><strong>BSc Computer Science:</strong><br>
+        Vibha Gawande - 9405497818</p>
+      </div>
+      
+      <div class="footer-col social">
+        <h4>Follow Us</h4>
+        <p>
+          <a href="#" aria-label="Facebook">
+            <svg class="social-icon" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99h-2.54v-2.89h2.54V9.41c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.19 2.23.19v2.44h-1.25c-1.23 0-1.61.77-1.61 1.56v1.88h2.74l-.44 2.89h-2.3v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+          </a>
+        </p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <iframe src="https://maps.google.com/maps?q=spk%20college&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="100" style="border:0;"></iframe>
+      </div>
+    </div>
+    <p class="copy">&copy; 2025 Shri Pancham Khemraj Mahavidyalaya, Sawantwadi</p>
+  </footer>
+
+  <!-- Footer -->
+  
+  <script src="assets/js/script.js"></script>
+  
+  <!-- Dynamic Content Loading Script -->
+  <script>
+    // Function to load homepage content from database
+    async function loadHomepageContent() {
+        try {
+            const response = await fetch('get-homepage-content.php');
+            const data = await response.json();
+            
+            if (data.success) {
+                // Load notices
+                const noticesContent = document.getElementById('notices-content');
+                if (data.notices.length > 0) {
+                    noticesContent.innerHTML = data.notices.map(notice => 
+                        `<p>${notice.content}</p>`
+                    ).join('');
+                } else {
+                    noticesContent.innerHTML = '<p>No notices available</p>';
+                }
+                
+                // Load achievements
+                const achievementsContent = document.getElementById('achievements-content');
+                if (data.achievements.length > 0) {
+                    achievementsContent.innerHTML = data.achievements.map(achievement => 
+                        `<p>${achievement.description}</p>`
+                    ).join('');
+                } else {
+                    achievementsContent.innerHTML = '<p>No achievements available</p>';
+                }
+                
+                // Load events
+                const eventsContent = document.getElementById('events-content');
+                if (data.events.length > 0) {
+                    eventsContent.innerHTML = data.events.map(event => {
+                        let eventText = event.description;
+                        if (event.venue) {
+                            eventText += ` (${event.venue})`;
+                        }
+                        return `<p>${eventText}</p>`;
+                    }).join('');
+                } else {
+                    eventsContent.innerHTML = '<p>No upcoming events available</p>';
+                }
+            } else {
+                console.error('Error loading content:', data.error);
+                // Show fallback content
+                document.getElementById('notices-content').innerHTML = '<p>Content loading failed</p>';
+                document.getElementById('achievements-content').innerHTML = '<p>Content loading failed</p>';
+                document.getElementById('events-content').innerHTML = '<p>Content loading failed</p>';
+            }
+        } catch (error) {
+            console.error('Error fetching content:', error);
+            // Show fallback content
+            document.getElementById('notices-content').innerHTML = '<p>Content loading failed</p>';
+            document.getElementById('achievements-content').innerHTML = '<p>Content loading failed</p>';
+            document.getElementById('events-content').innerHTML = '<p>Content loading failed</p>';
+        }
+    }
+    
+    // Load content when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+        loadHomepageContent();
+    });
+  </script>
+</body>
+</html>

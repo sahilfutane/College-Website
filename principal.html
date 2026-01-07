@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Principal Message - SPK Mahavidyalaya</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
+  <style>
+    .principal-section {
+      padding: 60px 0;
+      background: #f8f9fa;
+    }
+    
+    .principal-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    
+    .principal-photo-container {
+      text-align: center;
+    }
+    
+    .principal-photo {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+    }
+    
+    .principal-name {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 5px;
+    }
+    
+    .principal-title {
+      color: #7f8c8d;
+      font-style: italic;
+    }
+    
+    .principal-message {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .principal-message h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+    }
+    
+    .principal-message p {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+    
+    .quote {
+      font-style: italic;
+      color: #3498db;
+      border-left: 4px solid #3498db;
+      padding-left: 15px;
+      margin: 20px 0;
+    }
+    
+    .signature {
+      font-weight: bold;
+      color: #2c3e50;
+      margin-top: 20px;
+    }
+    
+    @media (max-width: 768px) {
+      .principal-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      
+      .principal-photo {
+        width: 200px;
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navbar -->
+  <div class="college-info">
+    <div class="container">
+      <img src="https://www.spkcollege.org/uploads/1640692866.png" alt="College Logo" class="college-logo" />
+      <h2>Sindhudurg Zilla Shikshan Prasarak Mandal's</h2>
+      <h1>Shri Pancham Khemraj Mahavidyalaya, Sawantwadi</h1>
+      <h3>(Autonomous)</h3>
+      <p>
+        Affiliated to University of Mumbai,<br />
+        NAAC Re-Accredited 'A' grade in 3rd Cycle with 3.06 CGPA in May 2019
+      </p>
+    </div>
+  </div>
+
+  <!-- Responsive Navbar -->
+  <header>
+    <div class="nav-container">
+      <div class="logo-title">SPK College</div>
+
+      <!-- Hamburger Icon -->
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="about-us.html">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a href="about-us.html">About SPK</a></li>
+            <li><a href="about-us.html#vision">Vision and Mission</a></li>
+            <li><a href="president.html">President Message</a></li>
+            <li><a href="principal.html">Principal Message</a></li>
+            <li><a href="administrative-staff.html">Administrative Staff</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">Admission</a>
+          <ul class="dropdown-menu">
+            <li><a href="certificate-courses.html">Certificate Course</a></li>
+            <li><a href="admission-contact.html">Admission Contact</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Departments</a>
+          <ul class="dropdown-menu">
+            <li class="dropdown">
+              <a href="#">Science</a>
+              <ul class="dropdown-menu">
+                <li><a href="computer-science.html">B.Sc. Computer Science</a></li>
+                <li><a href="bsc-physics.html">B.Sc. Physics</a></li>
+                <li><a href="bsc-chemistry.html">B.Sc. Chemistry</a></li>
+                <li><a href="computer-science.html">B.Sc. Information Technology</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#">Arts</a>
+              <ul class="dropdown-menu">
+                <li><a href="ba-english.html">B.A. English</a></li>
+                <li><a href="ba-hindi.html">B.A. Hindi</a></li>
+                <li><a href="ba-marathi.html">B.A. Marathi</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#">Commerce</a>
+              <ul class="dropdown-menu">
+                <li><a href="bcom-bank-insu.html">B.Com Banking & Insurance</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        
+
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li class="dropdown login">
+          <a href="#">Login</a>
+          <ul class="dropdown-menu">
+            <li><a href="student-login.php">Student Login</a></li>
+            <li><a href="faculty-login.php">Faculty Login</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Principal Section -->
+  <section class="principal-section">
+    <div class="principal-container">
+      <div class="principal-photo-container">
+        <img src="assets/images/principal.jpg" alt="Dr. Deelip Laxman Bharmal" class="principal-photo">
+        <div class="principal-name">Dr. Deelip Laxman Bharmal</div>
+        <div class="principal-title">Principal</div>
+      </div>
+      
+      <div class="principal-message">
+        <h2>Principal's Message</h2>
+        
+        <p class="quote">"The highest education is that which does not merely give us information, but makes our life in harmony with all existence" - Rabindranath Tagore.</p>
+        
+        <p>Dear Parents and Students,</p>
+        
+        <p>It is with great pleasure and honor to welcome you to our college website. As a Principal, I am proud of our committed management and the dedicated staff to provide an excellent all-round education for our students. We all are working together as a team to promote academic achievement among our students.</p>
+        
+        <p>SPK College is an growing and improving on the talents and skills of staff, students and parents to provide a host of educational programs and projects. Wholesome participation is encouraged in the extensive range of extra-curricular activities on offer and care is also taken to ensure the well-being and happiness of each and every student in the college.</p>
+        
+        <p>With a long and rewarding history of achievements in education behind us, our college community continues to move forward together with confidence, pride and enthusiasm. I expect our students should be imparted an all round education so that they become multidimensional rather than uni-dimensional.</p>
+        
+        <p>In my view, acquiring information is no longer the main focus of education; instead the main aim of education is to build the powers of human mind and spirit. I believe in providing our students an environment, rich in knowledge and supportive for their extra curricular interests. We aim to evaluate our students on the basis of their physical, mental, social, emotional and intellectual development.</p>
+        
+        <p>I can proudly say <strong>"The tradition of excellence is ours; the choice of education is yours!"</strong></p>
+        
+        <p>I hope you enjoy your visit to the website and should you wish to contact us, please find details at the contact page.</p>
+        
+        <p class="signature">Thank You.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p><strong>Shri Pancham Khemraj Mahavidyalaya, Sawantwadi</strong><br>
+        Near Moti Talav, Tal - Sawantwadi, Dist - Sindhudurg, 416510</p>
+        <p>Phone: 02363-272017</p>
+        <p>Email: info@spkcollege.org</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
