@@ -1,0 +1,319 @@
+/* ==========================================
+   CERTIFICATE COURSES STYLES
+   ========================================== */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Certificate Courses Section */
+.certificate-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.certificate-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.certificate-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.certificate-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 15px;
+    font-family: 'Inter', sans-serif;
+}
+
+.section-intro {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Certificate Courses Grid */
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Certificate Course Cards */
+.certificate-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.certificate-card-header {
+    background: linear-gradient(135deg, #003366 0%, #0056b3 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.certificate-card-header h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.certificate-card-body {
+    padding: 25px;
+}
+
+.course-details {
+    margin-bottom: 20px;
+}
+
+.course-details p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.course-details strong {
+    color: #003366;
+    font-weight: 600;
+}
+
+.course-content {
+    margin: 20px 0;
+}
+
+.course-content h4 {
+    font-size: 1.1rem;
+    color: #003366;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.course-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.course-content li {
+    padding: 5px 0 5px 20px;
+    position: relative;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.course-content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #0056b3;
+    font-weight: bold;
+}
+
+.certification-info {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    border-left: 4px solid #0056b3;
+}
+
+.certification-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Apply Button */
+.btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #0056b3 0%, #003366 100%);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #003366 0%, #002244 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.3);
+}
+
+/* Admission Process Section */
+.admission-process {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.admission-process h3 {
+    color: #003366;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.admission-process ol {
+    max-width: 700px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+.admission-process ol li {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.contact-info {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+.contact-info strong {
+    color: #003366;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .certificate-section {
+        padding: 40px 15px;
+    }
+    
+    .certificate-header h1 {
+        font-size: 2rem;
+    }
+    
+    .section-intro {
+        font-size: 1rem;
+        padding: 0 15px;
+    }
+    
+    .certificate-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .certificate-card {
+        margin: 0 10px;
+    }
+    
+    .certificate-card-header h3 {
+        font-size: 1.2rem;
+    }
+    
+    .admission-process {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .certificate-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .certificate-card {
+        margin: 0 5px;
+    }
+    
+    .certificate-card-body {
+        padding: 20px;
+    }
+}
+
+/* Animation Effects */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.certificate-card {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.certificate-card:nth-child(1) { animation-delay: 0.1s; }
+.certificate-card:nth-child(2) { animation-delay: 0.2s; }
+.certificate-card:nth-child(3) { animation-delay: 0.3s; }
+.certificate-card:nth-child(4) { animation-delay: 0.4s; }
+.certificate-card:nth-child(5) { animation-delay: 0.5s; }
+.certificate-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.scroll-to-top:hover {
+    background: #003366;
+    transform: translateY(-3px);
+}
+
+/* Print Styles */
+@media print {
+    .certificate-section {
+        background: white;
+    }
+    
+    .certificate-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .btn-primary {
+        display: none;
+    }
+}

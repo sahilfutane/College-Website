@@ -1,0 +1,214 @@
+/* Navbar Fix CSS - Addresses layout issues after navbar elements removal */
+
+/* Reset navbar container for proper spacing */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #003366;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Ensure logo stays properly positioned */
+.logo-title {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Fix navigation links alignment */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ensure consistent link styling */
+.nav-links li {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+  display: block;
+  white-space: nowrap;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #ffd700;
+  color: black;
+}
+
+/* Fix dropdown positioning */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #003366;
+  list-style: none;
+  min-width: 200px;
+  border-radius: 0 0 5px 5px;
+  z-index: 1000;
+  display: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  width: 100%;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu li a {
+  padding: 10px 15px;
+  color: #fff;
+  display: block;
+  border-radius: 0;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #ffd700;
+  color: black;
+}
+
+/* Fix nested dropdowns */
+.dropdown-menu .dropdown {
+  position: relative;
+}
+
+.dropdown-menu .dropdown-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin-left: 0;
+  border-radius: 5px;
+}
+
+.dropdown-menu .dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Mobile responsive fixes */
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 10px 15px;
+  }
+  
+  .menu-toggle {
+    display: block;
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+    padding: 5px;
+  }
+  
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #003366;
+    padding: 10px 0;
+    margin-top: 10px;
+  }
+  
+  .nav-links.show {
+    display: flex;
+  }
+  
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+  
+  .nav-links li a {
+    padding: 12px;
+    display: block;
+  }
+  
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    min-width: auto;
+    background-color: #004080;
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  .dropdown-menu .dropdown-menu {
+    position: static;
+    margin-left: 20px;
+    background-color: #0056b3;
+    width: calc(100% - 20px);
+  }
+  
+  .dropdown:hover > .dropdown-menu {
+    display: none;
+  }
+  
+  .dropdown.open > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Ensure proper spacing for removed elements */
+.nav-links {
+  flex: 1;
+  justify-content: center;
+}
+
+/* Fix for very small screens */
+@media (max-width: 480px) {
+  .nav-container {
+    padding: 8px 10px;
+  }
+  
+  .logo-title {
+    font-size: 1rem;
+  }
+  
+  .nav-links li a {
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+}
+
+/* Ensure no horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Ensure dropdowns don't cause layout shifts */
+header {
+  overflow: visible !important;
+}

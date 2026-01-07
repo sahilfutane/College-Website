@@ -1,0 +1,631 @@
+/* Hero Banner */
+.hero {
+  position: relative;
+  background: url('C:\Users\Admin\OneDrive\Desktop\college website\assets\images\collegephoto.webp') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0; 
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.btn {
+  background-color: #ffd700;
+  color: #003366;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Stats Row */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #f1f1f1;
+  padding: 20px 0;
+}
+.stat h2 {
+  font-size: 2rem;
+  color: #003366;
+}
+.stat p {
+  font-size: 1rem;
+}
+
+/* About Preview */
+.about-preview {
+  display: flex;
+  align-items: center;
+  padding: 50px 15px;
+  gap: 30px;
+}
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+}
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.btn-outline {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: 2px solid #003366;
+  color: #003366;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* css for home boxes */
+ 
+
+.home-sections {
+  display: flex;
+  gap: 20px;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  /* margin-top: 40px; /* Adds space above */
+  /* margin-bottom: 40px; Adds space below */ 
+  margin: 5vh auto;
+}
+
+.info-box {
+  width: 30vw;
+  max-width: 320px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sub-box-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.sub-box {
+  background: #007bff;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  width: 45%;
+  text-align: center;
+  cursor: pointer;
+}
+
+.scroll-box {
+  height: 120px;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  scrollbar-width: thin; /* For modern browsers */
+  scrollbar-color: #888 transparent;
+}
+@media screen and (max-width: 768px) {
+  .home-sections {
+    flex-direction: column; /* Stacks boxes vertically */
+    align-items: center; /* Centers the boxes */
+  }
+   .info-box {
+    width: 90vw; /* Makes boxes take up full width */
+    margin-bottom: 20px; /* Adds spacing between stacked boxes */
+  }
+  .sub-box-container {
+    flex-direction: column; /* Stacks "Last Week" & "Previous Month" buttons */
+    gap: 5px; /* Reduces gap for compact view */
+  }
+   .sub-box {
+    width: 100%; /* Makes buttons full width for mobile */
+    text-align: center;
+  }
+    .scroll-box {
+    height: 150px; /* Slightly increases height for better readability */
+  }
+}
+/* css for next pages after clicking on  home boxes */
+.ncc-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.ncc-intro,
+.ncc-activities,
+.ncc-gallery,
+.ncc-benefits {
+  margin-bottom: 2rem;
+}
+
+.ncc-intro h2,
+.ncc-activities h3,
+.ncc-gallery h3,
+.ncc-benefits h3 {
+  color: #2c3e50;
+  border-bottom: 2px solid #2980b9;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ncc-activities ul {
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.ncc-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.ncc-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.ncc-gallery img:hover {
+  transform: scale(1.05);
+}
+
+.ncc-benefits p {
+  background-color: #f9f9f9;
+  border-left: 4px solid #2ecc71;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* ===== NSS SECTION STYLING ===== */
+.nss-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.nss-intro,
+.nss-activities,
+.nss-gallery,
+.nss-benefits {
+  margin-bottom: 2rem;
+}
+
+.nss-intro h2,
+.nss-activities h3,
+.nss-gallery h3,
+.nss-benefits h3 {
+  color: #2c3e50;
+  border-bottom: 2px solid #2980b9;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.nss-activities ul {
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.nss-activities li {
+  margin-bottom: 10px;
+}
+
+/* Gallery */
+.nss-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.nss-gallery .gallery-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nss-gallery .gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Benefits Box Style */
+.nss-benefits p {
+  background-color: #f9f9f9;
+  border-left: 4px solid #2ecc71;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* Lightbox Modal Styles */
+#imageModal {
+  position: fixed;
+  display: none;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#modalImage {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+.modal-nav {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  user-select: none;
+  transform: translateY(-50%);
+}
+
+.modal-nav.left {
+  left: 20px;
+}
+
+.modal-nav.right {
+  right: 20px;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 35px;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Shared Section Styles */
+.sports-section,
+.cultural-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.sports-intro,
+.sports-activities,
+.sports-gallery,
+.sports-benefits,
+.cultural-intro,
+.cultural-activities,
+.cultural-gallery,
+.cultural-benefits {
+  margin-bottom: 2rem;
+}
+
+.sports-intro h2,
+.sports-activities h3,
+.sports-gallery h3,
+.sports-benefits h3,
+.cultural-intro h2,
+.cultural-activities h3,
+.cultural-gallery h3,
+.cultural-benefits h3 {
+  color: #2c3e50;
+  border-bottom: 2px solid #2980b9;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.sports-activities ul,
+.cultural-activities ul {
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.sports-gallery .gallery-grid,
+.cultural-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.sports-gallery img,
+.cultural-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.sports-gallery img:hover,
+.cultural-gallery img:hover {
+  transform: scale(1.05);
+}
+
+.sports-benefits p,
+.cultural-benefits p {
+  background-color: #f9f9f9;
+  border-left: 4px solid #2ecc71;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* Lightbox shared for both */
+#imageModal {
+  position: fixed;
+  display: none;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#modalImage {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+.modal-nav {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  user-select: none;
+}
+
+.modal-nav.left {
+  left: 20px;
+}
+
+.modal-nav.right {
+  right: 20px;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 35px;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+
+/* News Ticker */
+.news-ticker {
+  background: #003366;
+  color: #fff;
+  padding: 10px 0;
+}
+.news-ticker h3 {
+  display: inline-block;
+  margin-right: 20px;
+}
+.news-ticker marquee {
+  vertical-align: middle;
+}
+
+/* Quick Links */
+.quick-links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 15px;
+  background: #f1f1f1;
+}
+.quick-links .card {
+  flex: 0 0 200px;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+.quick-links .card a {
+  text-decoration: none;
+  color: #003366;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ccc;
+  padding: 30px 15px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.footer-col {
+  flex: 0 0 220px;
+}
+.footer-col h4 {
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+.footer-col p, .footer-col a {
+  font-size: 0.9rem;
+  color: #ccc;
+  text-decoration: none;
+}
+.footer-col a:hover {
+  text-decoration: underline;
+}
+.copy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.8rem;
+}
+/* College Offerings & Events */
+.offerings {
+  padding: 40px 15px;
+  background-color: #f1f8e9; /* light green background */
+  text-align: center;
+}
+
+.offerings h2 {
+  font-size: 2rem;
+  color: #33691e; /* dark green */
+  margin-bottom: 30px;
+}
+
+.offer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.offer-card {
+
+  position: relative;
+  width: 220px;
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 1px solid #c5e1a5;
+  box-shadow: 0 4px 6px rgba(1, 1, 1, 0.1);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  
+  /* Transition for hover effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+.offer-card img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.offer-card h4 {
+  margin: 0 0 10px;
+  color: #f1f4ee;
+  font-size: 1.1rem;
+}
+.offer-card .overlay-text {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  color: #fff;
+  padding: 10px 15px;
+  box-sizing: border-box;
+}
+.offer-card .overlay-text h4 {
+  margin: 0 0 5px;
+  font-size: 1.1rem;
+}
+
+.offer-card .overlay-text p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.text-bar {
+ 
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(192, 192, 192, 0); /* Semi-transparent background */
+  color: #efeeee;
+  padding: 5px 0;
+  text-align: center;
+  
+
+
+}
+
+.text-bar h4 {
+  position: relative;
+  top: 15px; /* Moves text slightly downward */
+  font-size: 1rem;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.926);
+}
+.offer-card p {
+  font-size: 0.8rem;
+  color: #060202;
+  line-height: 1.4;
+}
+/* Footer social icons */
+.footer-col.social p {
+  display: flex;
+  gap: 15px;
+  justify-content: center; /* or center */
+  align-items: center;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  fill: #f2f2f2;               /* default color */
+  transition: fill 0.2s ease;
+  vertical-align: middle;
+}
+
+.footer-col.social a:hover .social-icon {
+  fill: #ffd700;            /* accent color on hover */
+}
+@media (max-width: 768px) {
+  .event-slide {
+    width: 100%; /* Full width on smaller screens */
+    max-width: 90%;
+  }
+}
+@media (min-width: 1024px) {
+  .events-carousel {
+    justify-content: space-between;
+  }
+}

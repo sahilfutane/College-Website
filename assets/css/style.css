@@ -1,0 +1,669 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #d8b3b3;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container for Padding */
+.container {
+  padding: 0 15px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* College Info Section */
+.college-info {
+  background-color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.college-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 4px;
+}
+
+.college-info h1 {
+  font-size: 1.6rem;
+  margin-bottom: 2px;
+  color: #003366;
+}
+
+.college-info h2 {
+  font-size: 1rem;
+  color: #444;
+}
+
+.college-info h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom:0.3 px;
+}
+
+.college-info p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.2;
+}
+
+/* Header and Navbar */
+/* Header and Navbar */
+header {
+  background-color: #003366;
+  padding: 6px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center; /* Ensures items are centered */
+  gap: 35px; /* Slightly more spacing between items */
+  flex-wrap: wrap;
+  margin: 0 auto;
+  padding: 0; /* Removed side padding */
+}
+
+nav li {
+  padding: 5px 10px; /* Adds some clickable padding for better UX */
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Main Content Section */
+.welcome-section {
+  padding: 2rem 15px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #003366;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* Responsive Navbar with Toggle */
+/* Navbar Container */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: #003366;
+  flex-wrap: wrap;
+  
+}
+
+/* Logo Title */
+.logo-title {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+  font-size: 1.5rem;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+  padding: 10px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  transition: background-color 0.3s ease;
+  border-radius: 4px;
+   display: inline-block;
+
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #ffd700;
+  color: black;
+}
+.nav-links li.login .dropdown-menu {
+  left: auto;
+  right: 0;
+}
+
+/* Responsive Behavior */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #003366;
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    border-top: 1px solid #fff;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    padding: 15px;
+    display: block;
+  }
+
+  /* Ensure dropdown behaves well in small screen */
+  .dropdown-menu {
+    position: static;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: none;
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+}
+ 
+
+/* About Us Section */
+.about-us {
+  padding: 2rem 15px;
+  background-color: #f9f9f9;
+}
+
+.about-us h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #003366;
+}
+
+.about-us h3 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: #003366;
+}
+
+.about-us .message {
+  margin-bottom: 1rem;
+}
+
+.about-us .message h4 {
+  font-size: 1.2rem;
+  color: #003366;
+}
+
+.about-us p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+/* Dropdown Style */
+/* Dropdown */
+nav ul li.dropdown {
+  position: relative;
+}
+
+nav ul li .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #003366;
+  list-style: none;
+  min-width: 200px;
+  border-radius: 0 0 5px 5px;
+  overflow: visible;
+  z-index: 1000;
+
+  /* New Added for Scrollable Dropdown */
+  max-height: none; /* Limit height */
+  /* overflow-y: auto; Scroll inside dropdown if needed */
+}
+
+/* Dropdown links */
+nav ul li .dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: normal;
+  border-bottom: 1px solid #fff;
+}
+
+/* Hover effect on dropdown links */
+nav ul li .dropdown-menu li a:hover {
+  background-color: #ffd700;
+  color: black;
+}
+
+/* Show dropdown on hover */
+
+
+/* Optional: Style the scrollbar inside dropdown for better look */
+nav ul li .dropdown-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+nav ul li .dropdown-menu::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 3px;
+}
+
+nav ul li .dropdown-menu::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+@media (min-width: 769px) {
+  nav ul li.dropdown:hover .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 768px) {
+  nav ul li .dropdown-menu {
+    display: none;        /* hide by default */
+  }
+  .dropdown-menu {
+    position: static;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none;
+  }
+  nav ul li.dropdown.open .dropdown-menu {
+    display: block;
+  }
+
+  /* Prevent hover opening on mobile */
+  nav ul li.dropdown:hover .dropdown-menu {
+    display: none;
+  }
+}
+
+/* 1) Hide all dropdowns by default */
+.nav-links .dropdown-menu {
+  display: none;
+}
+
+/* 2) Desktop: show on hover */
+@media (min-width: 769px) {
+  .nav-links li.dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* 3) Mobile: show only when .open is on the <li> */
+@media (max-width: 768px) {
+  .nav-links li.dropdown.open > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Make sure header/nav container does not clip the dropdown */
+.nav-container,
+header {
+  overflow: visible !important;
+}
+
+/* Dropdown positioning & style */
+.nav-links li.dropdown {
+  position: relative;           /* establish positioning context */
+}
+
+.nav-links .dropdown-menu {
+  position: absolute;           /* pop out of document flow */
+  top: 100%;                    /* directly below the parent <li> */
+  left: 0;
+  display: none;                /* hide by default */
+  background-color: #003366;
+  border-radius: 0 0 5px 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  min-width: 180px;
+  z-index: 1000;
+}
+
+/* Desktop: show on hover */
+@media (min-width: 769px) {
+  .nav-links li.dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Style the links inside the dropdown */
+.nav-links .dropdown-menu li a {
+  padding: 10px 15px;
+  white-space: nowrap;
+  display: block;
+  color: #fff;
+}
+
+/* Hover effect inside dropdown */
+.nav-links .dropdown-menu li a:hover {
+  background-color: #ffd700;
+  color: #000;
+}
+/* remove the little dots from the dropdown */
+.nav-links .dropdown-menu,
+.nav-links .dropdown-menu li {
+  list-style: none !important;
+  margin: 0;
+  padding: 0;
+}
+
+/* Allow the dropdown to overflow its parent */
+header,
+.nav-container,
+.nav-links {
+  overflow: visible !important;
+}
+
+/* Ensure the dropdown sits on top */
+.nav-links .dropdown-menu {
+  z-index: 9999;
+}
+/* Reserve space for the vertical scrollbar so it never shifts content */
+html {
+  scrollbar-gutter: stable;
+}
+body {
+  overflow-x: hidden;    /* never allow horizontal scroll */
+}
+
+
+/* General Dropdown Style */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Show dropdown on hover (desktop) */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Make dropdowns visible in mobile mode */
+.nav-links.mobile-active .dropdown .dropdown-menu {
+  display: block;
+  position: static;
+  box-shadow: rgb(196, 255, 173);
+  background-color: transparent;
+}
+
+/* Stack dropdown items in mobile */
+.nav-links.mobile-active .dropdown-menu li a {
+  padding-left: 20px;
+  display: block;
+}
+/* --- Multi‑level dropdown positioning --- */
+/* Ensure any nested .dropdown-menu is absolutely positioned beside its parent */
+.nav-links .dropdown-menu .dropdown {
+  position: relative;
+}
+
+.nav-links .dropdown-menu .dropdown-menu {
+  top: 0;
+  left: 100%;             /* open to the right of its parent */
+  position: absolute;
+  display: none;           /* hidden by default */
+  white-space: nowrap;
+}
+
+/* Desktop: show nested submenu on hover */
+@media (min-width: 769px) {
+  .nav-links .dropdown-menu li.dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Mobile: show nested submenu on click (JS toggles .open) */
+@media (max-width: 768px) {
+  .nav-links .dropdown-menu .dropdown-menu {
+    position: static;      /* flow in mobile stack */
+    left: auto;
+    top: auto;
+  }
+  .nav-links .dropdown-menu li.dropdown.open > .dropdown-menu {
+    display: block;
+  }
+}
+@media (min-width: 769px) {
+  /* by default open nested menus to the right */
+  .nav-links .dropdown-menu .dropdown-menu {
+    left: 100%;    /* position to the right of its parent */
+    right: auto;
+    top: 0;
+  }
+
+  /* if the dropdown is the last top‑level item, open its nested menu to the left */
+  .nav-links > li:last-child.dropdown .dropdown-menu .dropdown-menu,
+  .nav-links > li:nth-last-child(2).dropdown .dropdown-menu .dropdown-menu {
+    left: auto;    /* cancel right‑opening */
+    right: 100%;   /* open to the left of its parent */
+  }
+}
+
+/* Container Layout */
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Logo Styling */
+.logo-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+  
+} 
+
+/* Navigation Links Styling */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  display: block;
+}
+
+.nav-links li a:hover {
+  color: #ffd700;
+}
+/* Style for First-Level Dropdown */
+.nav-links .dropdown {
+  position: relative;
+}
+
+.nav-links .dropdown-menu {
+ position: absolute;
+  display: none;
+  background-color: #003366;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 999;
+  min-width: 180px;
+  border-radius: 4px;
+}
+
+.nav-links .dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Style for Second-Level Dropdown (Sub-menu of Science, Arts, Commerce) */
+.nav-links .dropdown-menu .dropdown {
+  position: relative;
+}
+
+.nav-links .dropdown-menu .dropdown-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin-left: -10px; /* Shift it slightly left if needed */
+  margin-top: 0;
+  border-radius: 4px;
+}
+
+.nav-links .dropdown-menu .dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+.nav-links .dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-links .dropdown-menu li a:hover {
+  background-color: #ffd700;
+  color: black;
+}
+
+.nav-links .dropdown-menu .dropdown-menu {
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Nested Dropdown (Second-Level) */
+.nav-links li .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #003366;
+  display: none;
+  min-width: 180px;
+  z-index: 999;
+}
+
+.nav-links li:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Make sure dropdown menus are hidden initially */
+.dropdown-menu {
+  display: none;
+  background-color: #003366;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Show dropdown on hover (for desktop) */
+.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Handle second-level dropdown inside dropdown */
+.dropdown-menu .dropdown {
+  position: relative;
+}
+
+.dropdown-menu .dropdown-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  display: none;
+  background-color: #003366;
+}
+
+.dropdown-menu .dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* ---------- Mobile-specific behavior ---------- */
+@media (max-width: 768px) {
+  .dropdown:hover > .dropdown-menu {
+    display: none; /* Disable hover effect on small screen */
+  }
+
+  .dropdown.open > .dropdown-menu {
+    display: block; /* Use JS to toggle */
+  }
+
+  .dropdown-menu .dropdown-menu {
+    position: static;   /* stack vertically */
+    left: auto;
+    top: auto;
+    padding-left: 15px; /* indent second level */
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+
+  .nav-links li.dropdown > a::after {
+    content: ' ▼';
+    font-size: 12px;
+  }
+
+  .dropdown-menu .dropdown > a::after {
+    content: ' ▶';
+    float: right;
+  }
+}

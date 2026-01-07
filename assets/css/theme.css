@@ -1,0 +1,179 @@
+/* ── theme.css ── */
+
+/* 1) Page background & text */
+html, body {
+  background-color: #ffffff !important;
+  color: #333333 !important;
+}
+
+/* 2) College-info (logo) panel */
+.college-info {
+  background-color: #e3f2fd !important;   /* light blue */
+}
+
+/* 3) Navbar */
+header,
+.nav-container {
+  background-color: #b380dc !important;   /* your chosen purple */
+}
+.nav-links li a {
+  color: #1a1515 !important;               /* dark text on purple */
+}
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #ffca28 !important;   /* golden hover */
+  color: #0b2545 !important;               /* deep navy text */
+}
+
+/* 4) Dropdown background & separators */
+.nav-links .dropdown-menu {
+  background-color: #f1f1f1 !important;    /* light grey */
+}
+.nav-links .dropdown-menu li {
+  border-bottom: 1px solid #ccc;           /* single line under each */
+}
+.nav-links .dropdown-menu li:last-child {
+  border-bottom: none;                     /* no line on last item */
+}
+
+/* ─────────────── HOME PAGE STYLES ─────────────── */
+
+/* Hero Banner */
+.hero {
+  position: relative;
+  background: url('assets/images/hero-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative; text-align: center; color: #fff;
+}
+.hero-content h1 { font-size: 3rem; margin-bottom: 1rem; }
+.hero-content p  { font-size: 1.2rem; margin-bottom: 1.5rem; }
+.btn {
+  background-color: #ffca28; color: #0b2545;
+  padding: 10px 20px; text-decoration: none;
+  border-radius: 4px; font-weight: bold;
+}
+
+/* Stats Row */
+.stats {
+  display: flex; justify-content: space-around;
+  background: #f1f1f1; padding: 20px 0;
+}
+.stat h2 { font-size: 2rem; color: #003366; }
+.stat p  { font-size: 1rem; }
+
+/* About Preview */
+.about-preview {
+  display: flex; align-items: center;
+  padding: 50px 15px; gap: 30px;
+}
+.about-image img {
+  width: 100%; max-width: 500px; border-radius: 8px;
+}
+.about-text h2 { font-size: 2rem; margin-bottom: 10px; }
+.btn-outline {
+  display: inline-block; margin-top: 15px;
+  padding: 8px 16px; border: 2px solid #0b2545;
+  color: #0b2545; text-decoration: none; border-radius: 4px;
+}
+
+/* Events Carousel */
+.events {
+  background: #fff; padding: 40px 15px; text-align: center;
+}
+.events h2 { margin-bottom: 20px; color: #003366; }
+.events-carousel {
+  display: flex; overflow-x: auto; gap: 20px;
+  scroll-behavior: smooth;
+}
+.event-slide {
+  flex: 0 0 auto; width: 250px;
+  background: #f9f9f9; border-radius: 8px;
+  padding: 10px; text-align: center;
+}
+.event-slide img { width: 100%; border-radius: 4px; }
+.event-slide h4 { margin: 10px 0 5px; }
+.event-slide p  { font-size: 0.9rem; }
+
+/* News Ticker */
+.news-ticker {
+  background: #b380dc; color: #1a1515; padding: 10px 0;
+}
+.news-ticker h3 {
+  display: inline-block; margin-right: 20px;
+}
+.news-ticker marquee {
+  vertical-align: middle;
+}
+
+/* College Offerings & Events */
+.offerings {
+  padding: 40px 15px; background-color: #f1f8e9;
+  text-align: center;
+}
+.offerings h2 {
+  font-size: 2rem; color: #33691e; margin-bottom: 30px;
+}
+.offer-row {
+  display: flex; flex-wrap: wrap;
+  justify-content: center; gap: 20px;
+}
+.offer-card {
+  background: #fff; border: 1px solid #c5e1a5;
+  border-radius: 8px; width: 220px; padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+.offer-card img { width: 60px; margin-bottom: 15px; }
+.offer-card h4 {
+  margin: 0 0 10px; color: #558b2f; font-size: 1.1rem;
+}
+.offer-card p { font-size: 0.9rem; color: #555; line-height: 1.4; }
+
+/* Footer */
+footer {
+  background: #222; color: #ddd; padding: 30px 15px;
+}
+.footer-columns {
+  display: flex; justify-content: space-around;
+  flex-wrap: wrap; gap: 30px;
+}
+.footer-col {
+  flex: 0 0 220px; margin: 10px;
+}
+.footer-col h4 {
+  color: #ffca28; margin-bottom: 10px;
+}
+.footer-col p, .footer-col a {
+  font-size: 0.9rem; color: #ccc; text-decoration: none;
+}
+.footer-col a:hover {
+  text-decoration: underline;
+}
+.copy {
+  text-align: center; margin-top: 20px; font-size: 0.8rem;
+}
+
+/* Social icons in footer */
+.footer-col.social p {
+  display: flex; gap: 15px; align-items: center;
+}
+.social-icon {
+  width: 24px; height: 24px; fill: #ddd;
+  transition: fill 0.2s;
+}
+.footer-col.social a:hover .social-icon {
+  fill: #ffca28;
+}
